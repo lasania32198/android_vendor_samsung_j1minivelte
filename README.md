@@ -1,17 +1,18 @@
 # Samsung Galaxy J1 Mini Prime SM-J106F vendor files
 
 This repository contains the proprietary files staged for the J106F device
-tree. The active LineageOS bring-up branch stores source blobs beneath
-`j1minivelte/proprietary/`.
+tree. The intended Android source checkout path is **`vendor/samsung`**.
+The device-specific files live under `vendor/samsung/j1minivelte/`.
 
-The generated copy makefile is `j1minivelte-vendor-blobs.mk` at the
-repository root. The device wrapper at
-`j1minivelte/j1minivelte-vendor.mk` includes it from the expected Android
-source path `vendor/samsung/j1minivelte/j1minivelte-vendor-blobs.mk`.
+The generated copy makefile is located at
+`vendor/samsung/j1minivelte-vendor-blobs.mk`. The device wrapper is
+`vendor/samsung/j1minivelte/j1minivelte-vendor.mk` and includes that root
+makefile. Proprietary source files live under
+`vendor/samsung/j1minivelte/proprietary/`.
 
 The bring-up branch corrects the source paths to match the committed
-`proprietary/` directory. Its copy list was checked against the Git tree:
-all 197 referenced source files exist in the repository.
+`j1minivelte/proprietary/` directory. Its copy list has been checked
+against the repository tree: all 197 referenced source files exist.
 
 This validates repository path consistency only. It does not prove that
 every blob matches the exact SM-J106F stock firmware or that the Android 9
